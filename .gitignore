@@ -1,0 +1,8 @@
+work/
+*.wlf
+*.bak
+transcript
+*.cr.mti
+*.mpf
+db/
+incremental_db/
